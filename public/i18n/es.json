@@ -1,0 +1,16 @@
+{
+  "toolbar": {
+    "title": "Sunedu"
+  },
+  "Universities": {
+    "title": "Universidades Peruanas",
+    "go_to_website": "Ir al Sitio Web",
+    "share": "Compartir Universidad"
+  },
+  "footer": {
+    "copyright": "Copyright © 2025 SUNEDU. Todos los derechos reservados.",
+    "developed_by": "Desarrollado por",
+    "portal_link": "Portal SUNEDU",
+    "data_note": "Datos proporcionados por Hipo Labs API; SUNEDU no es responsable de la exactitud del contenido."
+  }
+}

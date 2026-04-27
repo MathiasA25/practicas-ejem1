@@ -1,0 +1,17 @@
+<mat-toolbar>
+  <img src="https://www.google.com/s2/favicons?domain=sunedu.gob.pe&sz=128" alt="SUNEDU Logo"/>
+  <span>SUNEDU</span>
+
+  <span class="spacer"></span>
+
+  <mat-button-toggle-group [value]="currentLang">
+    @for (language of languages; track language){
+      <mat-button-toggle
+      [value]="language"
+      (click)="useLanguage(language)">
+      {{language.toUpperCase()}}
+      </mat-button-toggle>
+    }
+  </mat-button-toggle-group>
+
+</mat-toolbar>

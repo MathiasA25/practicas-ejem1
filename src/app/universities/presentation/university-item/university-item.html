@@ -1,0 +1,23 @@
+<mat-card class="university-card">
+  <img mat-card-image
+       [alt]="university().name"
+       [src]="university().logoUrl"
+       (error)="onImageError($event)"/>
+<mat-card-header>
+  <mat-card-title>{{university().name}}</mat-card-title>
+  <mat-card-subtitle>{{university().country}}</mat-card-subtitle>
+</mat-card-header>
+<mat-card-content>
+  <p>{{university().primaryDomain}}</p>
+</mat-card-content>
+  <mat-card-actions class="actions-section">
+    <a [href]="university().primaryWebPage" class="action.button" color="primary"
+    mat-button
+    target="_blank">{{'Universities.go_to_website' | translate}}</a>
+    <span class="default-spacer"></span>
+    <button mat-button (click)="shareUniversity()">
+      {{'Universities.share' | translate}}
+    </button>
+  </mat-card-actions>
+
+</mat-card>
